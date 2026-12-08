@@ -163,13 +163,6 @@ export const cookieControlConfig: CookieControlConfig = {
 					thirdPartyCookies: false,
 					url: "https://help.hotjar.com/hc/en-us/articles/115011789248-Hotjar-Cookie-Information",
 				},
-				{
-					name: "Google Optimize",
-					description:
-						"We use Google Optimize to experiment with new content and designs to help improve our services. It uses cookies to remember which experiments a user has seen.",
-					thirdPartyCookies: false,
-					url: "https://policies.google.com/technologies/cookies?hl=en-US",
-				},
 			],
 			onAccept: function (): void {
 				CookieControl.analyticsCookies = true;
